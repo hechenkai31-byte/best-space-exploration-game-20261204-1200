@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Frontier — Space Exploration Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>STARLIGHT FRONTIER</h1>
+    <p class="sub">Explore the Aurelia system. Mine resources. Log discoveries. Return home.</p>
+  </header>
+  <div id="hud">
+    <div class="hud-box"><span>⛽ Fuel</span><b id="fuel">100</b></div>
+    <div class="hud-box"><span>◆ Helium-3</span><b id="r-he">0 / 100</b></div>
+    <div class="hud-box"><span>▣ Titanium</span><b id="r-ti">0 / 60</b></div>
+    <div class="hud-box"><span>◈ Water Ice</span><b id="r-h2o">0 / 40</b></div>
+    <div class="hud-box"><span>⬡ Data Cores</span><b id="r-data">0 / 3</b></div>
+    <div class="hud-box"><span>Score</span><b id="score">0</b></div>
+  </div>
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="panels">
+    <div class="panel">
+      <h2>How to play</h2>
+      <p><b>W A S D</b> or <b>arrow keys</b>: thrust &nbsp;·&nbsp; <b>Mouse click</b>: set a waypoint, ship flies there &nbsp;·&nbsp; <b>E</b>: mine / scan when close to a planet &nbsp;·&nbsp; <b>R</b>: restart &nbsp;·&nbsp; <b>P</b>: pause</p>
+      <p>Goal: collect 100 Helium-3, 60 Titanium, 40 Water Ice and 3 Data Cores, then fly back to <b>Aurelia</b> (home) to win. Fuel drains while thrusting. Refuel for free at Aurelia and at Nexus Station.</p>
+      <p id="objective">Objective: visit planets, mine resources, find 3 Data Cores.</p>
+      <p id="status">Status: ready — launch from Aurelia.</p>
+    </div>
+    <div class="panel">
+      <h2>Discovery log</h2>
+      <ol id="log"><li>06 Dec 2026 — Launched from Aurelia. The system is uncharted. Good hunting, Captain.</li></ol>
+    </div>
+  </div>
+  <footer>Starlight Frontier — an original game. No network requests. All files are local.</footer>
+</div>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;background:#05070f;color:#dfe8ff;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+#app{max-width:1000px;margin:0 auto;padding:16px}
+header h1{margin:0;font-size:28px;letter-spacing:4px;color:#ffd166}
+header .sub{margin:4px 0 12px;color:#9fb3e8}
+#hud{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.hud-box{background:#101a33;border:1px solid #2a3d6e;border-radius:8px;padding:8px 10px;min-width:110px}
+.hud-box span{display:block;font-size:12px;color:#9fb3e8}
+.hud-box b{font-size:18px;color:#fff}
+#game{display:block;width:100%;background:#070d1f;border:1px solid #2a3d6e;border-radius:10px}
+#panels{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.panel{background:#0c1428;border:1px solid #22345e;border-radius:10px;padding:12px}
+.panel h2{margin:0 0 8px;font-size:16px;color:#ffd166}
+.panel p{margin:6px 0;font-size:14px;line-height:1.5}
+#log{margin:0;padding-left:20px;font-size:13px;line-height:1.6}
+#status{color:#7cf2c0}
+footer{margin-top:12px;font-size:12px;color:#7d8fb8}
+@media (max-width:700px){#panels{grid-template-columns:1fr}}
